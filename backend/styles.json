@@ -1,0 +1,23 @@
+{
+  "pattern1": {
+    "font": "Noto Sans JP",
+    "size": 48,
+    "color": "#ffffff",
+    "outline": 4,
+    "shadow": 2
+  },
+  "pattern2": {
+    "font": "Noto Sans JP",
+    "size": 96,
+    "color": "#ffff00",
+    "outline": 4,
+    "shadow": 2
+  },
+  "pattern3": {
+    "font": "Noto Sans JP",
+    "size": 48,
+    "color": "#ff0000",
+    "outline": 4,
+    "shadow": 2
+  }
+}
